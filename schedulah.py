@@ -15,13 +15,13 @@ if os.path.exists(filename):
 else:
     data = []
 
-for task in data:
-    if task["time"] ==  curr_time:
-        print(f"do {task["name"]}")
-time.sleep(1)
+# for task in data:
+#     if task["time"] ==  curr_time:
+#         print(f"do {task["name"]}")
+# time.sleep(1)
 
-with open(filename, "w") as f:
-    json.dump(data, f, indent=4)
+# with open(filename, "w") as f:
+#     json.dump(data, f, indent=4)
 
 
 
